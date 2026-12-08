@@ -1,0 +1,4 @@
+DROP TABLE IF EXISTS appointment_audit;
+DROP TABLE IF EXISTS appointments;
+DROP TABLE IF EXISTS tasks;
+DROP TABLE IF EXISTS contacts;
